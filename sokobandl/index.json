@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "sokobondl",
-  "generatedAt": "2026-11-17T02:55:01.6036630Z",
+  "generatedAt": "2026-11-25T00:34:43.8039430Z",
   "days": [
     {
       "date": "2026-09-28",
@@ -1576,6 +1576,205 @@
         }
       ],
       "publishedAt": "2026-11-17T02:55:01.6036630Z"
+    },
+    {
+      "date": "2026-11-30",
+      "file": "levels/2026-11-30.html",
+      "weekId": "W31",
+      "day": 0,
+      "title": "Critical Line",
+      "w": 7,
+      "h": 6,
+      "boxes": 2,
+      "levels": 2,
+      "mechanics": [
+        "twin"
+      ],
+      "tutorials": [
+        "twin"
+      ],
+      "credits": [
+        {
+          "tag": "twin",
+          "title": "Claude improves the proven lower bound on zeta zeros lying on the critical line",
+          "url": "https://www.anthropic.com/research/riemann-zeta",
+          "note": "An unreleased Claude proved that more than two thirds of the zeta function\u0027s zeros lie on the critical line. Any zero off the line comes with a mirror-image twin; here the crates do."
+        }
+      ],
+      "publishedAt": "2026-11-25T00:34:43.8039430Z"
+    },
+    {
+      "date": "2026-12-01",
+      "file": "levels/2026-12-01.html",
+      "weekId": "W31",
+      "day": 1,
+      "title": "Black Ice",
+      "w": 7,
+      "h": 6,
+      "boxes": 2,
+      "levels": 2,
+      "mechanics": [
+        "slide",
+        "twin"
+      ],
+      "tutorials": [
+        "slide"
+      ],
+      "credits": [
+        {
+          "tag": "twin",
+          "title": "Claude improves the proven lower bound on zeta zeros lying on the critical line",
+          "url": "https://www.anthropic.com/research/riemann-zeta",
+          "note": "An unreleased Claude proved that more than two thirds of the zeta function\u0027s zeros lie on the critical line. Any zero off the line comes with a mirror-image twin; here the crates do."
+        }
+      ],
+      "publishedAt": "2026-11-25T00:34:43.8039430Z"
+    },
+    {
+      "date": "2026-12-02",
+      "file": "levels/2026-12-02.html",
+      "weekId": "W31",
+      "day": 2,
+      "title": "Double Take",
+      "w": 8,
+      "h": 6,
+      "boxes": 2,
+      "levels": 1,
+      "mechanics": [
+        "slide",
+        "twin"
+      ],
+      "tutorials": [],
+      "credits": [
+        {
+          "tag": "twin",
+          "title": "Claude improves the proven lower bound on zeta zeros lying on the critical line",
+          "url": "https://www.anthropic.com/research/riemann-zeta",
+          "note": "An unreleased Claude proved that more than two thirds of the zeta function\u0027s zeros lie on the critical line. Any zero off the line comes with a mirror-image twin; here the crates do."
+        }
+      ],
+      "publishedAt": "2026-11-25T00:34:43.8039430Z"
+    },
+    {
+      "date": "2026-12-03",
+      "file": "levels/2026-12-03.html",
+      "weekId": "W31",
+      "day": 3,
+      "title": "Changing Places",
+      "w": 8,
+      "h": 6,
+      "boxes": 3,
+      "levels": 1,
+      "mechanics": [
+        "slide",
+        "twin"
+      ],
+      "tutorials": [],
+      "credits": [
+        {
+          "tag": "twin",
+          "title": "Claude improves the proven lower bound on zeta zeros lying on the critical line",
+          "url": "https://www.anthropic.com/research/riemann-zeta",
+          "note": "An unreleased Claude proved that more than two thirds of the zeta function\u0027s zeros lie on the critical line. Any zero off the line comes with a mirror-image twin; here the crates do."
+        }
+      ],
+      "publishedAt": "2026-11-25T00:34:43.8039430Z"
+    },
+    {
+      "date": "2026-12-04",
+      "file": "levels/2026-12-04.html",
+      "weekId": "W31",
+      "day": 4,
+      "title": "Smoke and Mirrors",
+      "w": 8,
+      "h": 6,
+      "boxes": 3,
+      "levels": 2,
+      "mechanics": [
+        "slide",
+        "launch",
+        "twin"
+      ],
+      "tutorials": [
+        "launch"
+      ],
+      "credits": [
+        {
+          "tag": "twin",
+          "title": "Claude improves the proven lower bound on zeta zeros lying on the critical line",
+          "url": "https://www.anthropic.com/research/riemann-zeta",
+          "note": "An unreleased Claude proved that more than two thirds of the zeta function\u0027s zeros lie on the critical line. Any zero off the line comes with a mirror-image twin; here the crates do."
+        }
+      ],
+      "publishedAt": "2026-11-25T00:34:43.8039430Z"
+    },
+    {
+      "date": "2026-12-05",
+      "file": "levels/2026-12-05.html",
+      "weekId": "W31",
+      "day": 5,
+      "title": "Reflecting Pool",
+      "w": 8,
+      "h": 7,
+      "boxes": 4,
+      "levels": 2,
+      "mechanics": [
+        "slide",
+        "plant",
+        "launch",
+        "twin"
+      ],
+      "tutorials": [
+        "plant"
+      ],
+      "credits": [
+        {
+          "tag": "twin",
+          "title": "Claude improves the proven lower bound on zeta zeros lying on the critical line",
+          "url": "https://www.anthropic.com/research/riemann-zeta",
+          "note": "An unreleased Claude proved that more than two thirds of the zeta function\u0027s zeros lie on the critical line. Any zero off the line comes with a mirror-image twin; here the crates do."
+        }
+      ],
+      "publishedAt": "2026-11-25T00:34:43.8039430Z"
+    },
+    {
+      "date": "2026-12-06",
+      "file": "levels/2026-12-06.html",
+      "weekId": "W31",
+      "day": 6,
+      "title": "Two Thirds",
+      "w": 9,
+      "h": 7,
+      "boxes": 4,
+      "levels": 1,
+      "mechanics": [
+        "slide",
+        "plant",
+        "launch",
+        "vent0_up",
+        "vent0_down",
+        "vent0_left",
+        "vent0_right",
+        "vent1_up",
+        "vent1_down",
+        "vent1_left",
+        "vent1_right",
+        "vent2_up",
+        "vent2_down",
+        "vent2_left",
+        "vent2_right",
+        "twin"
+      ],
+      "tutorials": [],
+      "credits": [
+        {
+          "tag": "twin",
+          "title": "Claude improves the proven lower bound on zeta zeros lying on the critical line",
+          "url": "https://www.anthropic.com/research/riemann-zeta",
+          "note": "An unreleased Claude proved that more than two thirds of the zeta function\u0027s zeros lie on the critical line. Any zero off the line comes with a mirror-image twin; here the crates do."
+        }
+      ],
+      "publishedAt": "2026-11-25T00:34:43.8039430Z"
     }
   ]
 }
