@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "sokobondl",
-  "generatedAt": "2026-11-25T00:34:43.8039430Z",
+  "generatedAt": "2026-11-30T05:45:56.2874720Z",
   "days": [
     {
       "date": "2026-09-28",
@@ -1775,6 +1775,191 @@
         }
       ],
       "publishedAt": "2026-11-25T00:34:43.8039430Z"
+    },
+    {
+      "date": "2026-12-07",
+      "file": "levels/2026-12-07.html",
+      "weekId": "W32",
+      "day": 0,
+      "title": "Positron",
+      "w": 6,
+      "h": 6,
+      "boxes": 4,
+      "levels": 2,
+      "mechanics": [
+        "annihilate"
+      ],
+      "tutorials": [
+        "annihilate"
+      ],
+      "credits": [
+        {
+          "tag": "annihilate",
+          "title": "Physicists trap antimatter in a breakthrough that could explain why the universe exists",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261124055849.htm",
+          "note": "Northwestern physicists caught a single positron from radioactive decay, slowed it and cooled it to just above absolute zero, to weigh matter against antimatter. Here the purple crates are antimatter: let one touch a crate and both are gone."
+        }
+      ],
+      "publishedAt": "2026-11-30T05:45:56.2874720Z"
+    },
+    {
+      "date": "2026-12-08",
+      "file": "levels/2026-12-08.html",
+      "weekId": "W32",
+      "day": 1,
+      "title": "Mirror Image",
+      "w": 8,
+      "h": 7,
+      "boxes": 5,
+      "levels": 2,
+      "mechanics": [
+        "twin",
+        "annihilate"
+      ],
+      "tutorials": [
+        "twin"
+      ],
+      "credits": [
+        {
+          "tag": "annihilate",
+          "title": "Physicists trap antimatter in a breakthrough that could explain why the universe exists",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261124055849.htm",
+          "note": "Northwestern physicists caught a single positron from radioactive decay, slowed it and cooled it to just above absolute zero, to weigh matter against antimatter. Here the purple crates are antimatter: let one touch a crate and both are gone."
+        }
+      ],
+      "publishedAt": "2026-11-30T05:45:56.2874720Z"
+    },
+    {
+      "date": "2026-12-09",
+      "file": "levels/2026-12-09.html",
+      "weekId": "W32",
+      "day": 2,
+      "title": "Opposite Numbers",
+      "w": 8,
+      "h": 7,
+      "boxes": 5,
+      "levels": 1,
+      "mechanics": [
+        "twin",
+        "annihilate"
+      ],
+      "tutorials": [],
+      "credits": [
+        {
+          "tag": "annihilate",
+          "title": "Physicists trap antimatter in a breakthrough that could explain why the universe exists",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261124055849.htm",
+          "note": "Northwestern physicists caught a single positron from radioactive decay, slowed it and cooled it to just above absolute zero, to weigh matter against antimatter. Here the purple crates are antimatter: let one touch a crate and both are gone."
+        }
+      ],
+      "publishedAt": "2026-11-30T05:45:56.2874720Z"
+    },
+    {
+      "date": "2026-12-10",
+      "file": "levels/2026-12-10.html",
+      "weekId": "W32",
+      "day": 3,
+      "title": "Pair Production",
+      "w": 9,
+      "h": 8,
+      "boxes": 6,
+      "levels": 1,
+      "mechanics": [
+        "twin",
+        "annihilate"
+      ],
+      "tutorials": [],
+      "credits": [
+        {
+          "tag": "annihilate",
+          "title": "Physicists trap antimatter in a breakthrough that could explain why the universe exists",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261124055849.htm",
+          "note": "Northwestern physicists caught a single positron from radioactive decay, slowed it and cooled it to just above absolute zero, to weigh matter against antimatter. Here the purple crates are antimatter: let one touch a crate and both are gone."
+        }
+      ],
+      "publishedAt": "2026-11-30T05:45:56.2874720Z"
+    },
+    {
+      "date": "2026-12-11",
+      "file": "levels/2026-12-11.html",
+      "weekId": "W32",
+      "day": 4,
+      "title": "Magnetic Bottle",
+      "w": 8,
+      "h": 6,
+      "boxes": 6,
+      "levels": 3,
+      "mechanics": [
+        "tug",
+        "annihilate"
+      ],
+      "tutorials": [
+        "stick",
+        "tug"
+      ],
+      "credits": [
+        {
+          "tag": "annihilate",
+          "title": "Physicists trap antimatter in a breakthrough that could explain why the universe exists",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261124055849.htm",
+          "note": "Northwestern physicists caught a single positron from radioactive decay, slowed it and cooled it to just above absolute zero, to weigh matter against antimatter. Here the purple crates are antimatter: let one touch a crate and both are gone."
+        }
+      ],
+      "publishedAt": "2026-11-30T05:45:56.2874720Z"
+    },
+    {
+      "date": "2026-12-12",
+      "file": "levels/2026-12-12.html",
+      "weekId": "W32",
+      "day": 5,
+      "title": "Dirac Sea",
+      "w": 8,
+      "h": 7,
+      "boxes": 7,
+      "levels": 2,
+      "mechanics": [
+        "plant",
+        "tug",
+        "annihilate"
+      ],
+      "tutorials": [
+        "plant"
+      ],
+      "credits": [
+        {
+          "tag": "annihilate",
+          "title": "Physicists trap antimatter in a breakthrough that could explain why the universe exists",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261124055849.htm",
+          "note": "Northwestern physicists caught a single positron from radioactive decay, slowed it and cooled it to just above absolute zero, to weigh matter against antimatter. Here the purple crates are antimatter: let one touch a crate and both are gone."
+        }
+      ],
+      "publishedAt": "2026-11-30T05:45:56.2874720Z"
+    },
+    {
+      "date": "2026-12-13",
+      "file": "levels/2026-12-13.html",
+      "weekId": "W32",
+      "day": 6,
+      "title": "CP Violation",
+      "w": 9,
+      "h": 7,
+      "boxes": 6,
+      "levels": 1,
+      "mechanics": [
+        "plant",
+        "tug",
+        "annihilate"
+      ],
+      "tutorials": [],
+      "credits": [
+        {
+          "tag": "annihilate",
+          "title": "Physicists trap antimatter in a breakthrough that could explain why the universe exists",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261124055849.htm",
+          "note": "Northwestern physicists caught a single positron from radioactive decay, slowed it and cooled it to just above absolute zero, to weigh matter against antimatter. Here the purple crates are antimatter: let one touch a crate and both are gone."
+        }
+      ],
+      "publishedAt": "2026-11-30T05:45:56.2874720Z"
     }
   ]
 }
