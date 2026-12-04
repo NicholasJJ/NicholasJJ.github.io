@@ -1346,10 +1346,10 @@
       "boxes": 2,
       "levels": 2,
       "mechanics": [
-        "launch"
+        "vent"
       ],
       "tutorials": [
-        "launch"
+        "vent"
       ],
       "credits": [
         {
@@ -1372,7 +1372,7 @@
       "boxes": 2,
       "levels": 1,
       "mechanics": [
-        "launch"
+        "vent"
       ],
       "tutorials": [],
       "credits": [
@@ -1396,19 +1396,7 @@
       "boxes": 2,
       "levels": 1,
       "mechanics": [
-        "launch",
-        "vent0_up",
-        "vent0_down",
-        "vent0_left",
-        "vent0_right",
-        "vent1_up",
-        "vent1_down",
-        "vent1_left",
-        "vent1_right",
-        "vent2_up",
-        "vent2_down",
-        "vent2_left",
-        "vent2_right"
+        "vent"
       ],
       "tutorials": [],
       "credits": [
@@ -1432,19 +1420,7 @@
       "boxes": 2,
       "levels": 1,
       "mechanics": [
-        "launch",
-        "vent0_up",
-        "vent0_down",
-        "vent0_left",
-        "vent0_right",
-        "vent1_up",
-        "vent1_down",
-        "vent1_left",
-        "vent1_right",
-        "vent2_up",
-        "vent2_down",
-        "vent2_left",
-        "vent2_right"
+        "vent"
       ],
       "tutorials": [],
       "credits": [
@@ -1468,19 +1444,7 @@
       "boxes": 2,
       "levels": 2,
       "mechanics": [
-        "launch",
-        "vent0_up",
-        "vent0_down",
-        "vent0_left",
-        "vent0_right",
-        "vent1_up",
-        "vent1_down",
-        "vent1_left",
-        "vent1_right",
-        "vent2_up",
-        "vent2_down",
-        "vent2_left",
-        "vent2_right",
+        "vent",
         "fall"
       ],
       "tutorials": [
@@ -1508,19 +1472,7 @@
       "levels": 2,
       "mechanics": [
         "slide",
-        "launch",
-        "vent0_up",
-        "vent0_down",
-        "vent0_left",
-        "vent0_right",
-        "vent1_up",
-        "vent1_down",
-        "vent1_left",
-        "vent1_right",
-        "vent2_up",
-        "vent2_down",
-        "vent2_left",
-        "vent2_right",
+        "vent",
         "fall"
       ],
       "tutorials": [
@@ -1549,19 +1501,7 @@
       "mechanics": [
         "slide",
         "fight",
-        "launch",
-        "vent0_up",
-        "vent0_down",
-        "vent0_left",
-        "vent0_right",
-        "vent1_up",
-        "vent1_down",
-        "vent1_left",
-        "vent1_right",
-        "vent2_up",
-        "vent2_down",
-        "vent2_left",
-        "vent2_right",
+        "vent",
         "fall"
       ],
       "tutorials": [
@@ -1692,11 +1632,11 @@
       "levels": 2,
       "mechanics": [
         "slide",
-        "launch",
+        "vent",
         "twin"
       ],
       "tutorials": [
-        "launch"
+        "vent"
       ],
       "credits": [
         {
@@ -1721,7 +1661,7 @@
       "mechanics": [
         "slide",
         "plant",
-        "launch",
+        "vent",
         "twin"
       ],
       "tutorials": [
@@ -1750,19 +1690,7 @@
       "mechanics": [
         "slide",
         "plant",
-        "launch",
-        "vent0_up",
-        "vent0_down",
-        "vent0_left",
-        "vent0_right",
-        "vent1_up",
-        "vent1_down",
-        "vent1_left",
-        "vent1_right",
-        "vent2_up",
-        "vent2_down",
-        "vent2_left",
-        "vent2_right",
+        "vent",
         "twin"
       ],
       "tutorials": [],
