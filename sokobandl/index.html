@@ -110,14 +110,16 @@ Routes: /sokobandl/            today's puzzle (or the nearest one)
 
 	<dialog class="sok-dialog sok-send" id="sokSendDlg" aria-labelledby="sokSendTitle">
 		<div class="sok-tut-head">
-			<h2 id="sokSendTitle">send to leaderboard</h2>
+			<h2 id="sokSendTitle">solved!</h2>
 			<button type="button" class="sok-dialog-close" id="sokSendClose" aria-label="close">&times;</button>
 		</div>
 		<form id="sokSendForm" autocomplete="off">
-			<p class="sok-send-help">Pick three letters. Names are claimed per day, first come, first served.</p>
+			<p class="sok-send-result" id="sokSendResult"></p>
+			<p class="sok-send-help">Add yourself to today&rsquo;s leaderboard? Pick three letters. Names are claimed per day, first come, first served.</p>
 			<input type="text" id="sokSendName" maxlength="3" autocapitalize="characters" spellcheck="false" aria-label="three-letter name" placeholder="ABC">
 			<button type="submit" id="sokSendGo">send</button>
 			<p class="sok-send-msg" id="sokSendMsg" aria-live="polite"></p>
+			<p class="sok-send-skip"><button type="button" class="sok-linkbtn" id="sokSendSkip">not now</button></p>
 		</form>
 	</dialog>
 

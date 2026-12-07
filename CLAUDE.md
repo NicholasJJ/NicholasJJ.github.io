@@ -177,9 +177,13 @@ The puzzles are made elsewhere (the SteamedHams repo's `dailygen publish … --o
 - **Leaderboard** (`assets/sokobandl-api.js`, talking to the separate
   `sokobandl-api` repo deployed on Vercel at
   `https://sokobandl-api-three.vercel.app`; see that repo's README). No
-  accounts: after solving, "send to leaderboard" (under the result) opens a
-  popup for a **three-letter name, unique per day only** (free again the next
-  day). The server scores the solve from the trace itself and returns a
+  accounts: about a second after the day's puzzle is solved, a "solved!"
+  popup shows the result and asks for a **three-letter name, unique per day
+  only** (free again the next day). It is offered once per solve
+  (`lbOffered` in the day's record), only when the solve can be sent and
+  hasn't been; "not now" closes it, and "send to leaderboard" under the
+  result reopens it. On phones it doesn't auto-focus the name box, so the
+  keyboard only opens on a tap. The server scores the solve from the trace itself and returns a
   private token for that day, kept in `localStorage` as
   `sokobandl:lb:<date>` = `{ name, token, result }`; the last name used is
   remembered in `sokobandl:lb-name`. The public leaderboard shows rank, name

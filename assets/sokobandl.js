@@ -304,7 +304,7 @@
 			if (!ticking) ticking = setInterval(function () { showTimer(false); }, 250);
 			showTimer(false);
 		}
-		function finish(m, undos) {
+		function finish(m, undos, justWon) {
 			if (ticking) { clearInterval(ticking); ticking = null; }
 			if (!rec.finishedAt) {
 				rec.finishedAt = Date.now();
@@ -331,6 +331,7 @@
 				fmt(rec.elapsedMs) + ' (' + resultDetail(rec) + ')' + (rec.tail || '!');
 			$('sokResult').hidden = false;
 			showLeaderboard();
+			if (justWon) offerSend();
 		}
 
 		// ---- the leaderboard (assets/sokobandl-api.js). Optional and never in
@@ -420,13 +421,31 @@
 		boardDlg.addEventListener('click', function (e) { if (e.target === boardDlg && boardDlg.close) boardDlg.close(); });
 		boardDlg.addEventListener('close', function () { try { frame.contentWindow.focus(); } catch (e) { /* ignore */ } });
 
-		$('sokSend').addEventListener('click', function () {
+		function openSend() {
 			$('sokSendName').value = API.lastName();
 			$('sokSendMsg').textContent = '';
+			$('sokSendResult').textContent = 'solved in ' + fmt(rec.elapsedMs) + ' \u00b7 ' + resultDetail(rec);
 			if (typeof sendDlg.showModal === 'function') sendDlg.showModal(); else sendDlg.setAttribute('open', '');
-			$('sokSendName').focus();
-			$('sokSendName').select();
-		});
+			// On phones, don't throw the keyboard up unasked; a tap on the box does it.
+			var coarse = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
+			if (!coarse) { $('sokSendName').focus(); $('sokSendName').select(); }
+			else $('sokSendGo').focus();
+		}
+		$('sokSend').addEventListener('click', openSend);
+
+		// Right after the day's puzzle is solved, offer the leaderboard as a
+		// popup, once per solve: a short pause first so the win banner is seen.
+		// Only when the solve can be sent and hasn't been, and nothing else is
+		// open. "send to leaderboard" under the result stays as the way back.
+		function offerSend() {
+			if (!API || API.pass(day.date) || rec.lbOffered || !solvedTrace()) return;
+			rec.lbOffered = true;
+			saveRecord(day.date, rec);
+			setTimeout(function () {
+				if (API.pass(day.date) || sendDlg.open || boardDlg.open || tutDialog.open || $('sokAbout').open) return;
+				openSend();
+			}, 900);
+		}
 		$('sokSendName').addEventListener('input', function () {
 			var v = this.value.replace(/[^a-z]/gi, '').toUpperCase().slice(0, 3);
 			if (v !== this.value) this.value = v;
@@ -456,6 +475,8 @@
 			});
 		});
 		$('sokSendClose').addEventListener('click', function () { if (sendDlg.close) sendDlg.close(); else sendDlg.removeAttribute('open'); });
+		$('sokSendSkip').addEventListener('click', function () { if (sendDlg.close) sendDlg.close(); else sendDlg.removeAttribute('open'); });
+		sendDlg.addEventListener('close', function () { try { frame.contentWindow.focus(); } catch (e) { /* ignore */ } });
 		sendDlg.addEventListener('click', function (e) { if (e.target === sendDlg && sendDlg.close) sendDlg.close(); });
 
 		function shareText() { return $('sokResultText').textContent + '\n' + shareLink(day.date); }
@@ -533,7 +554,7 @@
 					else setStatus('you fell in — undo or reset', true);
 					break;
 				case 'win':
-					if (!m.tutorial) finish(m.moves, m.undos);
+					if (!m.tutorial) finish(m.moves, m.undos, true);
 					else setStatus('tutorial done — on to the puzzle', false);
 					break;
 			}
