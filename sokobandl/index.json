@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "sokobondl",
-  "generatedAt": "2026-11-30T05:45:56.2874720Z",
+  "generatedAt": "2026-12-08T23:57:56.4745480Z",
   "days": [
     {
       "date": "2026-09-28",
@@ -1888,6 +1888,937 @@
         }
       ],
       "publishedAt": "2026-11-30T05:45:56.2874720Z"
+    },
+    {
+      "date": "2026-12-14",
+      "file": "levels/2026-12-14.html",
+      "weekId": "W33",
+      "day": 0,
+      "title": "Gravity Assist",
+      "w": 5,
+      "h": 5,
+      "boxes": 3,
+      "levels": 2,
+      "mechanics": [
+        "pull"
+      ],
+      "tutorials": [
+        "pull"
+      ],
+      "credits": [
+        {
+          "tag": "pull",
+          "title": "NASA\u0027s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
+          "note": "Europa Clipper swings past Earth and lets the planet haul it onward toward Jupiter. Here a tow crate cannot be pushed: walk away from it and it comes along behind you."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:51.9948290Z"
+    },
+    {
+      "date": "2026-12-15",
+      "file": "levels/2026-12-15.html",
+      "weekId": "W33",
+      "day": 1,
+      "title": "Slingshot",
+      "w": 5,
+      "h": 5,
+      "boxes": 3,
+      "levels": 1,
+      "mechanics": [
+        "pull"
+      ],
+      "tutorials": [],
+      "credits": [
+        {
+          "tag": "pull",
+          "title": "NASA\u0027s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
+          "note": "Europa Clipper swings past Earth and lets the planet haul it onward toward Jupiter. Here a tow crate cannot be pushed: walk away from it and it comes along behind you."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:51.9948290Z"
+    },
+    {
+      "date": "2026-12-16",
+      "file": "levels/2026-12-16.html",
+      "weekId": "W33",
+      "day": 2,
+      "title": "Flyby",
+      "w": 6,
+      "h": 5,
+      "boxes": 3,
+      "levels": 2,
+      "mechanics": [
+        "stick",
+        "pull"
+      ],
+      "tutorials": [
+        "stick"
+      ],
+      "credits": [
+        {
+          "tag": "pull",
+          "title": "NASA\u0027s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
+          "note": "Europa Clipper swings past Earth and lets the planet haul it onward toward Jupiter. Here a tow crate cannot be pushed: walk away from it and it comes along behind you."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:51.9948290Z"
+    },
+    {
+      "date": "2026-12-17",
+      "file": "levels/2026-12-17.html",
+      "weekId": "W33",
+      "day": 3,
+      "title": "Tether",
+      "w": 6,
+      "h": 6,
+      "boxes": 3,
+      "levels": 2,
+      "mechanics": [
+        "stick",
+        "tug",
+        "pull"
+      ],
+      "tutorials": [
+        "tug"
+      ],
+      "credits": [
+        {
+          "tag": "pull",
+          "title": "NASA\u0027s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
+          "note": "Europa Clipper swings past Earth and lets the planet haul it onward toward Jupiter. Here a tow crate cannot be pushed: walk away from it and it comes along behind you."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:51.9948290Z"
+    },
+    {
+      "date": "2026-12-18",
+      "file": "levels/2026-12-18.html",
+      "weekId": "W33",
+      "day": 4,
+      "title": "Tugboat",
+      "w": 6,
+      "h": 6,
+      "boxes": 3,
+      "levels": 2,
+      "mechanics": [
+        "stick",
+        "tug",
+        "screwpush",
+        "pull"
+      ],
+      "tutorials": [
+        "screw"
+      ],
+      "credits": [
+        {
+          "tag": "pull",
+          "title": "NASA\u0027s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
+          "note": "Europa Clipper swings past Earth and lets the planet haul it onward toward Jupiter. Here a tow crate cannot be pushed: walk away from it and it comes along behind you."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:51.9948290Z"
+    },
+    {
+      "date": "2026-12-19",
+      "file": "levels/2026-12-19.html",
+      "weekId": "W33",
+      "day": 5,
+      "title": "Tractor Beam",
+      "w": 7,
+      "h": 6,
+      "boxes": 4,
+      "levels": 2,
+      "mechanics": [
+        "stick",
+        "tug",
+        "screwpush",
+        "pull",
+        "fall"
+      ],
+      "tutorials": [
+        "fall"
+      ],
+      "credits": [
+        {
+          "tag": "pull",
+          "title": "NASA\u0027s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
+          "note": "Europa Clipper swings past Earth and lets the planet haul it onward toward Jupiter. Here a tow crate cannot be pushed: walk away from it and it comes along behind you."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:51.9948290Z"
+    },
+    {
+      "date": "2026-12-20",
+      "file": "levels/2026-12-20.html",
+      "weekId": "W33",
+      "day": 6,
+      "title": "Europa",
+      "w": 7,
+      "h": 8,
+      "boxes": 4,
+      "levels": 1,
+      "mechanics": [
+        "stick",
+        "tug",
+        "screwpush",
+        "pull",
+        "fall"
+      ],
+      "tutorials": [],
+      "credits": [
+        {
+          "tag": "pull",
+          "title": "NASA\u0027s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
+          "note": "Europa Clipper swings past Earth and lets the planet haul it onward toward Jupiter. Here a tow crate cannot be pushed: walk away from it and it comes along behind you."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:51.9948290Z"
+    },
+    {
+      "date": "2026-12-21",
+      "file": "levels/2026-12-21.html",
+      "weekId": "W34",
+      "day": 0,
+      "title": "Bird\u0027s Eye",
+      "w": 5,
+      "h": 5,
+      "boxes": 2,
+      "levels": 2,
+      "mechanics": [
+        "hide"
+      ],
+      "tutorials": [
+        "hide"
+      ],
+      "credits": [
+        {
+          "tag": "hide",
+          "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+          "note": "Eagles take adult baboons as big as some early human ancestors. Here an eagle watches its row and column: stay behind a crate, or let it have a monster and it leaves."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:52.2124910Z"
+    },
+    {
+      "date": "2026-12-22",
+      "file": "levels/2026-12-22.html",
+      "weekId": "W34",
+      "day": 1,
+      "title": "Take Cover",
+      "w": 6,
+      "h": 5,
+      "boxes": 2,
+      "levels": 1,
+      "mechanics": [
+        "hide"
+      ],
+      "tutorials": [],
+      "credits": [
+        {
+          "tag": "hide",
+          "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+          "note": "Eagles take adult baboons as big as some early human ancestors. Here an eagle watches its row and column: stay behind a crate, or let it have a monster and it leaves."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:52.2124910Z"
+    },
+    {
+      "date": "2026-12-23",
+      "file": "levels/2026-12-23.html",
+      "weekId": "W34",
+      "day": 2,
+      "title": "Shadow Play",
+      "w": 6,
+      "h": 6,
+      "boxes": 2,
+      "levels": 1,
+      "mechanics": [
+        "hide"
+      ],
+      "tutorials": [],
+      "credits": [
+        {
+          "tag": "hide",
+          "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+          "note": "Eagles take adult baboons as big as some early human ancestors. Here an eagle watches its row and column: stay behind a crate, or let it have a monster and it leaves."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:52.2124910Z"
+    },
+    {
+      "date": "2026-12-24",
+      "file": "levels/2026-12-24.html",
+      "weekId": "W34",
+      "day": 3,
+      "title": "Decoy",
+      "w": 6,
+      "h": 6,
+      "boxes": 3,
+      "levels": 1,
+      "mechanics": [
+        "hide"
+      ],
+      "tutorials": [],
+      "credits": [
+        {
+          "tag": "hide",
+          "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+          "note": "Eagles take adult baboons as big as some early human ancestors. Here an eagle watches its row and column: stay behind a crate, or let it have a monster and it leaves."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:52.2124910Z"
+    },
+    {
+      "date": "2026-12-25",
+      "file": "levels/2026-12-25.html",
+      "weekId": "W34",
+      "day": 4,
+      "title": "Feeding Frenzy",
+      "w": 6,
+      "h": 6,
+      "boxes": 3,
+      "levels": 2,
+      "mechanics": [
+        "hide",
+        "feed"
+      ],
+      "tutorials": [
+        "feed"
+      ],
+      "credits": [
+        {
+          "tag": "hide",
+          "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+          "note": "Eagles take adult baboons as big as some early human ancestors. Here an eagle watches its row and column: stay behind a crate, or let it have a monster and it leaves."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:52.2124910Z"
+    },
+    {
+      "date": "2026-12-26",
+      "file": "levels/2026-12-26.html",
+      "weekId": "W34",
+      "day": 5,
+      "title": "Food Chain",
+      "w": 7,
+      "h": 6,
+      "boxes": 3,
+      "levels": 3,
+      "mechanics": [
+        "fight",
+        "eat",
+        "hide",
+        "feed"
+      ],
+      "tutorials": [
+        "fight",
+        "eat"
+      ],
+      "credits": [
+        {
+          "tag": "hide",
+          "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+          "note": "Eagles take adult baboons as big as some early human ancestors. Here an eagle watches its row and column: stay behind a crate, or let it have a monster and it leaves."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:52.2124910Z"
+    },
+    {
+      "date": "2026-12-27",
+      "file": "levels/2026-12-27.html",
+      "weekId": "W34",
+      "day": 6,
+      "title": "Pecking Order",
+      "w": 7,
+      "h": 6,
+      "boxes": 3,
+      "levels": 1,
+      "mechanics": [
+        "fight",
+        "eat",
+        "hide",
+        "feed"
+      ],
+      "tutorials": [],
+      "credits": [
+        {
+          "tag": "hide",
+          "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+          "note": "Eagles take adult baboons as big as some early human ancestors. Here an eagle watches its row and column: stay behind a crate, or let it have a monster and it leaves."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:52.2124910Z"
+    },
+    {
+      "date": "2026-12-28",
+      "file": "levels/2026-12-28.html",
+      "weekId": "W35",
+      "day": 0,
+      "title": "Quarter Turn",
+      "w": 5,
+      "h": 5,
+      "boxes": 2,
+      "levels": 2,
+      "mechanics": [
+        "spin"
+      ],
+      "tutorials": [
+        "spin"
+      ],
+      "credits": [
+        {
+          "tag": "spin",
+          "title": "The narwhal\u0027s legendary \u0022unicorn horn\u0022 holds a remarkable engineering secret",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
+          "note": "A narwhal tusk is built of two microscopic spirals wound in opposite directions. Here a turnstile turns when you push one of its arms, and its other arms swing the opposite way round the post."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:56.0822190Z"
+    },
+    {
+      "date": "2026-12-29",
+      "file": "levels/2026-12-29.html",
+      "weekId": "W35",
+      "day": 1,
+      "title": "Over the Wall",
+      "w": 5,
+      "h": 5,
+      "boxes": 2,
+      "levels": 3,
+      "mechanics": [
+        "vent",
+        "spin"
+      ],
+      "tutorials": [
+        "vent",
+        "sweep"
+      ],
+      "credits": [
+        {
+          "tag": "spin",
+          "title": "The narwhal\u0027s legendary \u0022unicorn horn\u0022 holds a remarkable engineering secret",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
+          "note": "A narwhal tusk is built of two microscopic spirals wound in opposite directions. Here a turnstile turns when you push one of its arms, and its other arms swing the opposite way round the post."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:56.0822190Z"
+    },
+    {
+      "date": "2026-12-30",
+      "file": "levels/2026-12-30.html",
+      "weekId": "W35",
+      "day": 2,
+      "title": "Crosswind",
+      "w": 6,
+      "h": 5,
+      "boxes": 2,
+      "levels": 1,
+      "mechanics": [
+        "vent",
+        "spin"
+      ],
+      "tutorials": [],
+      "credits": [
+        {
+          "tag": "spin",
+          "title": "The narwhal\u0027s legendary \u0022unicorn horn\u0022 holds a remarkable engineering secret",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
+          "note": "A narwhal tusk is built of two microscopic spirals wound in opposite directions. Here a turnstile turns when you push one of its arms, and its other arms swing the opposite way round the post."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:56.0822190Z"
+    },
+    {
+      "date": "2026-12-31",
+      "file": "levels/2026-12-31.html",
+      "weekId": "W35",
+      "day": 3,
+      "title": "False Start",
+      "w": 6,
+      "h": 6,
+      "boxes": 3,
+      "levels": 1,
+      "mechanics": [
+        "vent",
+        "spin"
+      ],
+      "tutorials": [],
+      "credits": [
+        {
+          "tag": "spin",
+          "title": "The narwhal\u0027s legendary \u0022unicorn horn\u0022 holds a remarkable engineering secret",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
+          "note": "A narwhal tusk is built of two microscopic spirals wound in opposite directions. Here a turnstile turns when you push one of its arms, and its other arms swing the opposite way round the post."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:56.0822190Z"
+    },
+    {
+      "date": "2027-01-01",
+      "file": "levels/2027-01-01.html",
+      "weekId": "W35",
+      "day": 4,
+      "title": "Point of No Return",
+      "w": 6,
+      "h": 6,
+      "boxes": 3,
+      "levels": 1,
+      "mechanics": [
+        "vent",
+        "spin"
+      ],
+      "tutorials": [],
+      "credits": [
+        {
+          "tag": "spin",
+          "title": "The narwhal\u0027s legendary \u0022unicorn horn\u0022 holds a remarkable engineering secret",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
+          "note": "A narwhal tusk is built of two microscopic spirals wound in opposite directions. Here a turnstile turns when you push one of its arms, and its other arms swing the opposite way round the post."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:56.0822190Z"
+    },
+    {
+      "date": "2027-01-02",
+      "file": "levels/2027-01-02.html",
+      "weekId": "W35",
+      "day": 5,
+      "title": "Trapdoor",
+      "w": 7,
+      "h": 6,
+      "boxes": 4,
+      "levels": 3,
+      "mechanics": [
+        "mfall",
+        "vent",
+        "spin"
+      ],
+      "tutorials": [
+        "mfall",
+        "fall"
+      ],
+      "credits": [
+        {
+          "tag": "spin",
+          "title": "The narwhal\u0027s legendary \u0022unicorn horn\u0022 holds a remarkable engineering secret",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
+          "note": "A narwhal tusk is built of two microscopic spirals wound in opposite directions. Here a turnstile turns when you push one of its arms, and its other arms swing the opposite way round the post."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:56.0822190Z"
+    },
+    {
+      "date": "2027-01-03",
+      "file": "levels/2027-01-03.html",
+      "weekId": "W35",
+      "day": 6,
+      "title": "Maelstrom",
+      "w": 7,
+      "h": 6,
+      "boxes": 4,
+      "levels": 1,
+      "mechanics": [
+        "mfall",
+        "vent",
+        "spin",
+        "fall"
+      ],
+      "tutorials": [],
+      "credits": [
+        {
+          "tag": "spin",
+          "title": "The narwhal\u0027s legendary \u0022unicorn horn\u0022 holds a remarkable engineering secret",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
+          "note": "A narwhal tusk is built of two microscopic spirals wound in opposite directions. Here a turnstile turns when you push one of its arms, and its other arms swing the opposite way round the post."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:56.0822190Z"
+    },
+    {
+      "date": "2027-01-04",
+      "file": "levels/2027-01-04.html",
+      "weekId": "W36",
+      "day": 0,
+      "title": "One Bit",
+      "w": 5,
+      "h": 5,
+      "boxes": 2,
+      "levels": 2,
+      "mechanics": [
+        "click"
+      ],
+      "tutorials": [
+        "click"
+      ],
+      "credits": [
+        {
+          "tag": "click",
+          "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+          "note": "Living neurons wired to microelectronics learned to tell electrical patterns apart. Here a latch is one bit of memory: each crate that comes to rest on it flips the drawbridges."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:56.2795510Z"
+    },
+    {
+      "date": "2027-01-05",
+      "file": "levels/2027-01-05.html",
+      "weekId": "W36",
+      "day": 1,
+      "title": "Cold Storage",
+      "w": 5,
+      "h": 5,
+      "boxes": 2,
+      "levels": 2,
+      "mechanics": [
+        "slide",
+        "click"
+      ],
+      "tutorials": [
+        "slide"
+      ],
+      "credits": [
+        {
+          "tag": "click",
+          "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+          "note": "Living neurons wired to microelectronics learned to tell electrical patterns apart. Here a latch is one bit of memory: each crate that comes to rest on it flips the drawbridges."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:56.2795510Z"
+    },
+    {
+      "date": "2027-01-06",
+      "file": "levels/2027-01-06.html",
+      "weekId": "W36",
+      "day": 2,
+      "title": "Toggle",
+      "w": 6,
+      "h": 5,
+      "boxes": 2,
+      "levels": 1,
+      "mechanics": [
+        "slide",
+        "click"
+      ],
+      "tutorials": [],
+      "credits": [
+        {
+          "tag": "click",
+          "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+          "note": "Living neurons wired to microelectronics learned to tell electrical patterns apart. Here a latch is one bit of memory: each crate that comes to rest on it flips the drawbridges."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:56.2795510Z"
+    },
+    {
+      "date": "2027-01-07",
+      "file": "levels/2027-01-07.html",
+      "weekId": "W36",
+      "day": 3,
+      "title": "Short-Term Memory",
+      "w": 6,
+      "h": 6,
+      "boxes": 3,
+      "levels": 1,
+      "mechanics": [
+        "slide",
+        "click"
+      ],
+      "tutorials": [],
+      "credits": [
+        {
+          "tag": "click",
+          "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+          "note": "Living neurons wired to microelectronics learned to tell electrical patterns apart. Here a latch is one bit of memory: each crate that comes to rest on it flips the drawbridges."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:56.2795510Z"
+    },
+    {
+      "date": "2027-01-08",
+      "file": "levels/2027-01-08.html",
+      "weekId": "W36",
+      "day": 4,
+      "title": "Magnetic Core",
+      "w": 6,
+      "h": 6,
+      "boxes": 3,
+      "levels": 3,
+      "mechanics": [
+        "slide",
+        "tug",
+        "click"
+      ],
+      "tutorials": [
+        "tug",
+        "stick"
+      ],
+      "credits": [
+        {
+          "tag": "click",
+          "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+          "note": "Living neurons wired to microelectronics learned to tell electrical patterns apart. Here a latch is one bit of memory: each crate that comes to rest on it flips the drawbridges."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:56.2795510Z"
+    },
+    {
+      "date": "2027-01-09",
+      "file": "levels/2027-01-09.html",
+      "weekId": "W36",
+      "day": 5,
+      "title": "Read Head",
+      "w": 7,
+      "h": 6,
+      "boxes": 4,
+      "levels": 2,
+      "mechanics": [
+        "slide",
+        "tug",
+        "pull",
+        "click"
+      ],
+      "tutorials": [
+        "pull"
+      ],
+      "credits": [
+        {
+          "tag": "click",
+          "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+          "note": "Living neurons wired to microelectronics learned to tell electrical patterns apart. Here a latch is one bit of memory: each crate that comes to rest on it flips the drawbridges."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:56.2795510Z"
+    },
+    {
+      "date": "2027-01-10",
+      "file": "levels/2027-01-10.html",
+      "weekId": "W36",
+      "day": 6,
+      "title": "Bit Rot",
+      "w": 7,
+      "h": 6,
+      "boxes": 4,
+      "levels": 2,
+      "mechanics": [
+        "slide",
+        "fight",
+        "tug",
+        "pull",
+        "click"
+      ],
+      "tutorials": [
+        "fight"
+      ],
+      "credits": [
+        {
+          "tag": "click",
+          "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+          "note": "Living neurons wired to microelectronics learned to tell electrical patterns apart. Here a latch is one bit of memory: each crate that comes to rest on it flips the drawbridges."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:56.2795510Z"
+    },
+    {
+      "date": "2027-01-11",
+      "file": "levels/2027-01-11.html",
+      "weekId": "W37",
+      "day": 0,
+      "title": "Who\u0027s There",
+      "w": 5,
+      "h": 5,
+      "boxes": 2,
+      "levels": 2,
+      "mechanics": [
+        "knock"
+      ],
+      "tutorials": [
+        "knock"
+      ],
+      "credits": [
+        {
+          "tag": "knock",
+          "title": "Physicists just sent an unblockable message through a brick wall using gravity",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261123005343.htm",
+          "note": "A moving counterweight spelled out a message in tiny changes of gravity, read on the far side of a wall. Here a knock on a drum wall moves the crate behind it."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:56.4745480Z"
+    },
+    {
+      "date": "2027-01-12",
+      "file": "levels/2027-01-12.html",
+      "weekId": "W37",
+      "day": 1,
+      "title": "Thin Walls",
+      "w": 5,
+      "h": 5,
+      "boxes": 2,
+      "levels": 1,
+      "mechanics": [
+        "knock"
+      ],
+      "tutorials": [],
+      "credits": [
+        {
+          "tag": "knock",
+          "title": "Physicists just sent an unblockable message through a brick wall using gravity",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261123005343.htm",
+          "note": "A moving counterweight spelled out a message in tiny changes of gravity, read on the far side of a wall. Here a knock on a drum wall moves the crate behind it."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:56.4745480Z"
+    },
+    {
+      "date": "2027-01-13",
+      "file": "levels/2027-01-13.html",
+      "weekId": "W37",
+      "day": 2,
+      "title": "Echo",
+      "w": 6,
+      "h": 5,
+      "boxes": 2,
+      "levels": 2,
+      "mechanics": [
+        "slide",
+        "knock"
+      ],
+      "tutorials": [
+        "slide"
+      ],
+      "credits": [
+        {
+          "tag": "knock",
+          "title": "Physicists just sent an unblockable message through a brick wall using gravity",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261123005343.htm",
+          "note": "A moving counterweight spelled out a message in tiny changes of gravity, read on the far side of a wall. Here a knock on a drum wall moves the crate behind it."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:56.4745480Z"
+    },
+    {
+      "date": "2027-01-14",
+      "file": "levels/2027-01-14.html",
+      "weekId": "W37",
+      "day": 3,
+      "title": "Seismograph",
+      "w": 6,
+      "h": 5,
+      "boxes": 3,
+      "levels": 1,
+      "mechanics": [
+        "slide",
+        "knock"
+      ],
+      "tutorials": [],
+      "credits": [
+        {
+          "tag": "knock",
+          "title": "Physicists just sent an unblockable message through a brick wall using gravity",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261123005343.htm",
+          "note": "A moving counterweight spelled out a message in tiny changes of gravity, read on the far side of a wall. Here a knock on a drum wall moves the crate behind it."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:56.4745480Z"
+    },
+    {
+      "date": "2027-01-15",
+      "file": "levels/2027-01-15.html",
+      "weekId": "W37",
+      "day": 4,
+      "title": "Aftershock",
+      "w": 6,
+      "h": 5,
+      "boxes": 3,
+      "levels": 1,
+      "mechanics": [
+        "slide",
+        "knock"
+      ],
+      "tutorials": [],
+      "credits": [
+        {
+          "tag": "knock",
+          "title": "Physicists just sent an unblockable message through a brick wall using gravity",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261123005343.htm",
+          "note": "A moving counterweight spelled out a message in tiny changes of gravity, read on the far side of a wall. Here a knock on a drum wall moves the crate behind it."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:56.4745480Z"
+    },
+    {
+      "date": "2027-01-16",
+      "file": "levels/2027-01-16.html",
+      "weekId": "W37",
+      "day": 5,
+      "title": "Listening Post",
+      "w": 7,
+      "h": 5,
+      "boxes": 4,
+      "levels": 2,
+      "mechanics": [
+        "slide",
+        "knock",
+        "hide"
+      ],
+      "tutorials": [
+        "hide"
+      ],
+      "credits": [
+        {
+          "tag": "knock",
+          "title": "Physicists just sent an unblockable message through a brick wall using gravity",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261123005343.htm",
+          "note": "A moving counterweight spelled out a message in tiny changes of gravity, read on the far side of a wall. Here a knock on a drum wall moves the crate behind it."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:56.4745480Z"
+    },
+    {
+      "date": "2027-01-17",
+      "file": "levels/2027-01-17.html",
+      "weekId": "W37",
+      "day": 6,
+      "title": "Gravity Telegram",
+      "w": 7,
+      "h": 5,
+      "boxes": 4,
+      "levels": 1,
+      "mechanics": [
+        "slide",
+        "knock",
+        "hide"
+      ],
+      "tutorials": [],
+      "credits": [
+        {
+          "tag": "knock",
+          "title": "Physicists just sent an unblockable message through a brick wall using gravity",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261123005343.htm",
+          "note": "A moving counterweight spelled out a message in tiny changes of gravity, read on the far side of a wall. Here a knock on a drum wall moves the crate behind it."
+        }
+      ],
+      "publishedAt": "2026-12-08T23:57:56.4745480Z"
     }
   ]
 }
