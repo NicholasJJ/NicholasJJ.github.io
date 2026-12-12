@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "sokobondl",
-  "generatedAt": "2026-12-08T23:57:56.4745480Z",
+  "generatedAt": "2026-12-12T01:28:11.9764500Z",
   "days": [
     {
       "date": "2026-09-28",
@@ -1894,10 +1894,10 @@
       "file": "levels/2026-12-14.html",
       "weekId": "W33",
       "day": 0,
-      "title": "Gravity Assist",
+      "title": "Low Orbit",
       "w": 5,
       "h": 5,
-      "boxes": 3,
+      "boxes": 2,
       "levels": 2,
       "mechanics": [
         "pull"
@@ -1913,17 +1913,17 @@
           "note": "Europa Clipper swings past Earth and lets the planet haul it onward toward Jupiter. Here a tow crate cannot be pushed: walk away from it and it comes along behind you."
         }
       ],
-      "publishedAt": "2026-12-08T23:57:51.9948290Z"
+      "publishedAt": "2026-12-12T01:28:11.9764500Z"
     },
     {
       "date": "2026-12-15",
       "file": "levels/2026-12-15.html",
       "weekId": "W33",
       "day": 1,
-      "title": "Slingshot",
+      "title": "Second Stage",
       "w": 5,
       "h": 5,
-      "boxes": 3,
+      "boxes": 2,
       "levels": 1,
       "mechanics": [
         "pull"
@@ -1937,51 +1937,24 @@
           "note": "Europa Clipper swings past Earth and lets the planet haul it onward toward Jupiter. Here a tow crate cannot be pushed: walk away from it and it comes along behind you."
         }
       ],
-      "publishedAt": "2026-12-08T23:57:51.9948290Z"
+      "publishedAt": "2026-12-12T01:28:11.9764500Z"
     },
     {
       "date": "2026-12-16",
       "file": "levels/2026-12-16.html",
       "weekId": "W33",
       "day": 2,
-      "title": "Flyby",
-      "w": 6,
-      "h": 5,
-      "boxes": 3,
-      "levels": 2,
-      "mechanics": [
-        "stick",
-        "pull"
-      ],
-      "tutorials": [
-        "stick"
-      ],
-      "credits": [
-        {
-          "tag": "pull",
-          "title": "NASA\u0027s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
-          "note": "Europa Clipper swings past Earth and lets the planet haul it onward toward Jupiter. Here a tow crate cannot be pushed: walk away from it and it comes along behind you."
-        }
-      ],
-      "publishedAt": "2026-12-08T23:57:51.9948290Z"
-    },
-    {
-      "date": "2026-12-17",
-      "file": "levels/2026-12-17.html",
-      "weekId": "W33",
-      "day": 3,
-      "title": "Tether",
+      "title": "Docking Clamp",
       "w": 6,
       "h": 6,
       "boxes": 3,
-      "levels": 2,
+      "levels": 3,
       "mechanics": [
         "stick",
-        "tug",
         "pull"
       ],
       "tutorials": [
+        "stick",
         "tug"
       ],
       "credits": [
@@ -1992,83 +1965,22 @@
           "note": "Europa Clipper swings past Earth and lets the planet haul it onward toward Jupiter. Here a tow crate cannot be pushed: walk away from it and it comes along behind you."
         }
       ],
-      "publishedAt": "2026-12-08T23:57:51.9948290Z"
+      "publishedAt": "2026-12-12T01:28:11.9764500Z"
     },
     {
-      "date": "2026-12-18",
-      "file": "levels/2026-12-18.html",
+      "date": "2026-12-17",
+      "file": "levels/2026-12-17.html",
       "weekId": "W33",
-      "day": 4,
-      "title": "Tugboat",
-      "w": 6,
+      "day": 3,
+      "title": "Tether",
+      "w": 4,
       "h": 6,
       "boxes": 3,
-      "levels": 2,
-      "mechanics": [
-        "stick",
-        "tug",
-        "screwpush",
-        "pull"
-      ],
-      "tutorials": [
-        "screw"
-      ],
-      "credits": [
-        {
-          "tag": "pull",
-          "title": "NASA\u0027s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
-          "note": "Europa Clipper swings past Earth and lets the planet haul it onward toward Jupiter. Here a tow crate cannot be pushed: walk away from it and it comes along behind you."
-        }
-      ],
-      "publishedAt": "2026-12-08T23:57:51.9948290Z"
-    },
-    {
-      "date": "2026-12-19",
-      "file": "levels/2026-12-19.html",
-      "weekId": "W33",
-      "day": 5,
-      "title": "Tractor Beam",
-      "w": 7,
-      "h": 6,
-      "boxes": 4,
-      "levels": 2,
-      "mechanics": [
-        "stick",
-        "tug",
-        "screwpush",
-        "pull",
-        "fall"
-      ],
-      "tutorials": [
-        "fall"
-      ],
-      "credits": [
-        {
-          "tag": "pull",
-          "title": "NASA\u0027s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
-          "note": "Europa Clipper swings past Earth and lets the planet haul it onward toward Jupiter. Here a tow crate cannot be pushed: walk away from it and it comes along behind you."
-        }
-      ],
-      "publishedAt": "2026-12-08T23:57:51.9948290Z"
-    },
-    {
-      "date": "2026-12-20",
-      "file": "levels/2026-12-20.html",
-      "weekId": "W33",
-      "day": 6,
-      "title": "Europa",
-      "w": 7,
-      "h": 8,
-      "boxes": 4,
       "levels": 1,
       "mechanics": [
         "stick",
         "tug",
-        "screwpush",
-        "pull",
-        "fall"
+        "pull"
       ],
       "tutorials": [],
       "credits": [
@@ -2079,7 +1991,91 @@
           "note": "Europa Clipper swings past Earth and lets the planet haul it onward toward Jupiter. Here a tow crate cannot be pushed: walk away from it and it comes along behind you."
         }
       ],
-      "publishedAt": "2026-12-08T23:57:51.9948290Z"
+      "publishedAt": "2026-12-12T01:28:11.9764500Z"
+    },
+    {
+      "date": "2026-12-18",
+      "file": "levels/2026-12-18.html",
+      "weekId": "W33",
+      "day": 4,
+      "title": "Cargo Bay",
+      "w": 6,
+      "h": 6,
+      "boxes": 3,
+      "levels": 3,
+      "mechanics": [
+        "slide",
+        "screwpush",
+        "pull"
+      ],
+      "tutorials": [
+        "screw",
+        "slide"
+      ],
+      "credits": [
+        {
+          "tag": "pull",
+          "title": "NASA\u0027s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
+          "note": "Europa Clipper swings past Earth and lets the planet haul it onward toward Jupiter. Here a tow crate cannot be pushed: walk away from it and it comes along behind you."
+        }
+      ],
+      "publishedAt": "2026-12-12T01:28:11.9764500Z"
+    },
+    {
+      "date": "2026-12-19",
+      "file": "levels/2026-12-19.html",
+      "weekId": "W33",
+      "day": 5,
+      "title": "Re-entry",
+      "w": 7,
+      "h": 6,
+      "boxes": 4,
+      "levels": 2,
+      "mechanics": [
+        "stick",
+        "tug",
+        "screwpush",
+        "pull",
+        "fall"
+      ],
+      "tutorials": [
+        "fall"
+      ],
+      "credits": [
+        {
+          "tag": "pull",
+          "title": "NASA\u0027s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
+          "note": "Europa Clipper swings past Earth and lets the planet haul it onward toward Jupiter. Here a tow crate cannot be pushed: walk away from it and it comes along behind you."
+        }
+      ],
+      "publishedAt": "2026-12-12T01:28:11.9764500Z"
+    },
+    {
+      "date": "2026-12-20",
+      "file": "levels/2026-12-20.html",
+      "weekId": "W33",
+      "day": 6,
+      "title": "Magnet Slide",
+      "w": 6,
+      "h": 6,
+      "boxes": 2,
+      "levels": 1,
+      "mechanics": [
+        "slide",
+        "stick"
+      ],
+      "tutorials": [],
+      "credits": [
+        {
+          "tag": "pull",
+          "title": "NASA\u0027s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
+          "note": "Europa Clipper swings past Earth and lets the planet haul it onward toward Jupiter. Here a tow crate cannot be pushed: walk away from it and it comes along behind you."
+        }
+      ],
+      "publishedAt": "2026-12-12T01:28:11.9764500Z"
     },
     {
       "date": "2026-12-21",
