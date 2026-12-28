@@ -44,6 +44,11 @@ defaults:
       path: "sokobandl"
     values:
       sitemap: false
+  # Sokobandl Tournament (multiplayer) is unlisted too.
+  - scope:
+      path: "sokobandltournament"
+    values:
+      sitemap: false
 
 # NOTE: setting `exclude` replaces Jekyll's defaults, so the standard
 # tooling entries have to be repeated here explicitly.
@@ -51,6 +56,7 @@ exclude:
   - CLAUDE.md
   - README.md
   - sokobandl/README.md
+  - sokobandltournament/README.md
   - .claude
   - Gemfile
   - Gemfile.lock

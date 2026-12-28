@@ -250,6 +250,19 @@ The puzzles are made elsewhere (the SteamedHams repo's `dailygen publish … --o
   `html::before` blue strip without `:has()`; `theme_color` recolours the
   mobile browser toolbar, which otherwise stays the header blue.
 
+### Sokobandl Tournament (`sokobandltournament/`)
+
+Fuel Run SUMO, a multiplayer sokoban arena game at `/sokobandltournament/`.
+Unlisted like the daily puzzle: nothing links to it, and `_config.yml` keeps it
+out of the sitemap and its README unpublished. `index.html` is **one generated
+~4 MB file** built in the SteamedHams repo (`Web/bench/race-2026-12`): never
+edit it by hand, and commit only finished builds. It has no front matter, so
+Jekyll copies it verbatim. Its realtime server is a separate Cloudflare Worker
+project (`~/PersonalWebsite/sokobandl-tournament-server`), not `sokobandl-api`.
+It is a standalone page in the site's style, purple where Sokobandl is pink.
+Routes, palette and update steps are in
+[`sokobandltournament/README.md`](sokobandltournament/README.md).
+
 ### Design System
 
 - **Color-coded sections**: Each section (home / research / projects) has its own background + flower + fractal-stroke colors. In fractal mode these are defined in `SECTION_COLORS` in the inline script and interpolated as you scroll between sections. `styles.css` also defines per-page body-ID colors (`#index`, `#research`, `#projects`) used by the legacy/simple styling.
@@ -319,6 +332,7 @@ The site is hosted on GitHub Pages. Changes are deployed by:
 - `_layouts/`, `_includes/` - blog page templates and the reading-time helper
 - `blog/index.html` - topic-grouped blog index; `blog/posts.json` - manifest the fractal consumes
 - `sokobandl/` - the daily sokoban: `index.html` shell, `replay/index.html` trace visualizer, generator-owned `index.json` + `levels/*.html`, `README.md` (the handover contract); `assets/sokobandl*.css` / `.js` are its styling and logic (`-text.js` editable strings, `-trace.js` recording/export, `-api.js` the leaderboard client, `-replay.js` the visualizer)
+- `sokobandltournament/` - the multiplayer game: generated `index.html` (never hand-edit) and `README.md` (the handover contract)
 - `assets/blog.css` - all blog styling; `assets/footnotes.js` - popup footnotes
 - `_site/` - Jekyll build output, gitignored, never committed
 - `research.html`, `projects.html` - redirect stubs to `index.html#research` / `#projects`
