@@ -78,5 +78,5 @@ closes and its link says so.
 3. Commit this folder and push. GitHub Pages caches for 10 minutes, so for a while some players
    may still have the previous page. The page sends a protocol version, and an out-of-date one gets a "reload" screen.
 
-Each build adds about 1 to 4 MB to the git history for good, so commit finished builds, not
-every iteration.
+Git stores each build as a difference from the last one, so small code changes add only a few KB.
+A build with a new puzzle pack can add about 1 MB for good. Commit tested builds only.
